@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            margin: 0;
+            display: flex;
+            font-family: Arial, sans-serif;
+        }
+        .left-side{
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+            padding: 10px;
+            background-color: hsl(222, 42%, 94%);
+        }
+        .left-sides-img{
+            width: 50px;
+        }
+        .gmail-side{
+            display: flex;
+            flex-direction: column;
+            padding: 20px;
+            background-color: hsl(228, 71%, 99%);
+        }
+        .gmail-sides-top{
+            display: flex;
+            gap: 10px;
+            font-weight: 600;
+            font-size: 18px;
+            padding: 10px;
+        }
+        .compose-div{
+            display: flex;
+            background-color: hsl(204, 100%, 88%);
+            padding: 10px;
+            border-radius: 20px;
+            font-weight: 600;
+            width: 150px;
+        }
+        .list-of-gmailside{
+            display: flex;
+            flex-direction: column;
+            padding: 10px;
+        }
+        .list1{
+            display: flex;
+            gap: 20px;
+            width: 250px;
+        }
+        .list1 img{
+            width: 40px;
+        }
+        .label-of-gmail{
+            display: flex;
+            flex-direction: column;
+        }
+        .label1{
+            display: flex;
+        }
+        .label-h1{
+            display: flex;
+            justify-content: space-between;
+            width: 250px;
+            font-weight: 600;
+        }
+        .main-screen{
+            padding: 10px;
+        }
+        .top-of-main{
+            display: flex;
+            flex-direction: row;
+            height: 50px;
+            padding: 10px 0px;
+            gap: 20px;
+        }
+        .search{
+            display: flex;
+            flex-direction: row;
+            width: 500px;
+            justify-content: space-between;
+            background-color: hsl(222, 42%, 94%);
+            padding: 5px 15px;
+            border-radius: 50px;
+            
+        }
+        .search img{
+            width: 40px;
+            height: 40px;
+            
+        }
+        .search-left{
+            display: flex;
+            gap: 20px;
+        }
+        .active-main-top{
+            background-color: hsl(222, 42%, 94%);
+            padding: 10px 10px;
+            width: 60px;
+            height: 20px;
+            border-radius: 40px;
+            margin-top: 5px;
+        }
+        .account-top{
+            display: flex;
+            gap: 20px;
+            border: 2px solid;
+            font-size: 25px;
+            padding: 5px;
+            border-radius: 30px;
+            overflow: hidden;
+        }
+        .jihc{
+            font-weight: 600;
+            margin-top: 3px;
+        }
+        .main-screen-settings img{
+            width: 900px;
+        }
+        .chat1{
+            display: flex;
+            width: 900px;
+            justify-content: space-between;
+            background-color: hsl(222, 63%, 97%);
+            margin-bottom: 20px;
+        }
+        .chat1:hover{
+            transition: 0.1s;
+            scale: 1.03;
+            box-shadow: 1px 1px 1px 1px rgb(112, 112, 112);
+        }
+        .chat1 img{
+            width: 50px;
+        }
+        .chat1 span{
+            font-weight: 700;
+        } 
+    </style>
+</head>
+<body>
+    <div class="left-side">
+        <img src="photo_5418319609091264147_m.jpg" class="left-sides-img">
+        <img src="photo_5418319609091264150_m (1).jpg" class="left-sides-img">
+        <img src="photo_5418319609091264155_m (1).jpg" class="left-sides-img">
+        <img src="photo_5418319609091264156_m (1).jpg" class="left-sides-img">
+    </div>
+    <div class="gmail-side">
+        <div class="gmail-sides-top">
+            <img src="photo_5418319609091264158_m.jpg" class="icon-of-gmail">
+            <p>Gmail</p>
+        </div>
+        <div class="compose-div">
+            <img src="photo_5418319609091264159_m (1).jpg" class="compose-img">
+            <p>Compose</p>
+        </div>
+        <div class="list-of-gmailside">
+            <div class="list1" style="background-color: hsl(217, 91%, 91%);border-radius: 20px;overflow: hidden;">
+                <img src="photo_5418319609091264160_m (1).jpg" class="icon-of-list">
+                <p>Inbox</p>
+                </p>
+            </div>
+            <div class="list1">
+                <img src="photo_5418319609091264161_m.jpg" class="icon-of-list">
+                <p>Starred</p>
+                </p>
+            </div><div class="list1">
+                <img src="photo_5418319609091264162_m.jpg" class="icon-of-list">
+                <p>Snoozed</p>
+                </p>
+            </div><div class="list1">
+                <img src="photo_5418319609091264165_m.jpg" class="icon-of-list">
+                <p>Sent</p>
+                </p>
+            </div><div class="list1">
+                <img src="photo_5418319609091264166_m.jpg" class="icon-of-list">
+                <p style="font-weight: 600;">Drafts</p>
+                </p>
+            </div><div class="list1">
+                <img src="photo_5418319609091264170_m.jpg" class="icon-of-list">
+                <p>More</p>
+                </p>
+            </div>
+        </div>
+        <div class="label-of-gmail">
+            <div class="label-h1">
+                <p>Labels</p>
+                <p>+</p>
+            </div>
+            <div class="label1">
+                <img src="photo_5418319609091264182_m.jpg" class="label1-img">
+                <p style="font-weight: 600;">Kundyz</p>
+            </div>
+            <div class="label1">
+                <img src="photo_5418319609091264182_m.jpg" class="label1-img">
+                <p>university</p>
+            </div>
+        </div>
+    </div>
+    <div class="main-screen">
+        <div class="top-of-main">
+            <div class="search">
+                <div class="search-left">
+                <img src="photo_5418319609091264175_m.jpg" class="search-img">
+                <p>Search mail</p></div>
+                <img src="photo_5418319609091264192_m.jpg" class="search-img">
+            </div>
+            <div class="active-main-top">
+                <span>Active</span>
+            </div>
+            <img src="photo_5418319609091264193_m (1).jpg" class="img-main-top">
+            <img src="photo_5418319609091264195_m.jpg" class="img-main-top">
+            <img src="photo_5418319609091264196_m.jpg" class="img-main-top">
+            <div class="account-top">
+                <img src="photo_5418319609091264197_m.jpg" class="account-img">
+                <p class="jihc">JIHC</p>
+                <img src="photo_5418319609091264198_m.jpg" class="account-img">
+            </div>
+
+        </div>
+        <div class="main-screen-settings">
+            <img src="photo_5418319609091264238_y.jpg" class="setting">
+        </div>
+        <div class="chats">
+            <div class="chat1"><div >
+                <img src="photo_5418319609091264239_m.jpg" class="chat-img">
+                <span>Lorem Ipsum</span></div>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa, beatae.</p>
+                <span class="date-of-chat">13.01.2026</span>
+            </div>
+            <div class="chat1"><div >
+                <img src="photo_5418319609091264239_m.jpg" class="chat-img">
+                <span>Lorem Ipsum</span></div>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa, beatae.</p>
+                <span class="date-of-chat">13.01.2026</span>
+            </div>
+            <div class="chat1"><div >
+                <img src="photo_5418319609091264239_m.jpg" class="chat-img">
+                <span>Lorem Ipsum</span></div>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa, beatae.</p>
+                <span class="date-of-chat">13.01.2026</span>
+            </div>
+            <div class="chat1"><div >
+                <img src="photo_5418319609091264239_m.jpg" class="chat-img">
+                <span>Lorem Ipsum</span></div>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa, beatae.</p>
+                <span class="date-of-chat">13.01.2026</span>
+            </div>
+            <div class="chat1"><div >
+                <img src="photo_5418319609091264239_m.jpg" class="chat-img">
+                <span>Lorem Ipsum</span></div>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa, beatae.</p>
+                <span class="date-of-chat">13.01.2026</span>
+            </div>
+            <div class="chat1"><div >
+                <img src="photo_5418319609091264239_m.jpg" class="chat-img">
+                <span>Lorem Ipsum</span></div>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa, beatae.</p>
+                <span class="date-of-chat">13.01.2026</span>
+            </div>
+            <div class="chat1"><div >
+                <img src="photo_5418319609091264239_m.jpg" class="chat-img">
+                <span>Lorem Ipsum</span></div>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa, beatae.</p>
+                <span class="date-of-chat">13.01.2026</span>
+            </div>
+            <div class="chat1"><div >
+                <img src="photo_5418319609091264239_m.jpg" class="chat-img">
+                <span>Lorem Ipsum</span></div>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa, beatae.</p>
+                <span class="date-of-chat">13.01.2026</span>
+            </div>
+            <div class="chat1"><div >
+                <img src="photo_5418319609091264239_m.jpg" class="chat-img">
+                <span>Lorem Ipsum</span></div>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa, beatae.</p>
+                <span class="date-of-chat">13.01.2026</span>
+            </div>
+            <div class="chat1"><div >
+                <img src="photo_5418319609091264239_m.jpg" class="chat-img">
+                <span>Lorem Ipsum</span></div>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa, beatae.</p>
+                <span class="date-of-chat">13.01.2026</span>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
